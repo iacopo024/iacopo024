@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">Iacopo Uccelli — Independent builder</title>
+<desc id="desc">Dark editorial banner with cream typography, a lime accent and geometric paths joining ideas to products.</desc>
+<rect width="1280" height="360" rx="20" fill="#101819"/>
+<path d="M920 0V360M1000 0V360M1080 0V360M1160 0V360M1240 0V360M880 60H1280M880 140H1280M880 220H1280M880 300H1280" stroke="#233131" fill="none"/>
+<path d="M910 278V110H1000V190H1080V80H1184" fill="none" stroke="#bce96c" stroke-width="3"/>
+<circle cx="910" cy="278" r="7" fill="#bce96c"/><circle cx="1000" cy="110" r="6" fill="#101819" stroke="#bce96c" stroke-width="3"/><circle cx="1080" cy="190" r="6" fill="#101819" stroke="#bce96c" stroke-width="3"/>
+<circle cx="1184" cy="80" r="10" fill="#bce96c"/><path d="M1184 62V98M1166 80H1202" stroke="#101819" stroke-width="2"/>
+<rect x="54" y="46" width="8" height="8" fill="#bce96c"/>
+<text x="78" y="56" fill="#bce96c" font-family="monospace" font-size="15" letter-spacing="3">INDEPENDENT BUILDER</text>
+<text x="50" y="150" fill="#f3f1e9" font-family="Arial, Helvetica, sans-serif" font-size="76" font-weight="700" letter-spacing="-3">Iacopo Uccelli</text>
+<text x="54" y="207" fill="#b8c2bd" font-family="Arial, Helvetica, sans-serif" font-size="28">From real problems to useful products.</text>
+<path d="M54 251H810" stroke="#33423c"/>
+<text x="54" y="296" fill="#f3f1e9" font-family="monospace" font-size="15" letter-spacing="2">WEB APPS / PWA / AUTOMATION / AI</text>
+</svg>
